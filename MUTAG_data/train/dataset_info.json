@@ -1,0 +1,75 @@
+{
+  "builder_name": "json",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "mutag",
+  "dataset_size": 596764,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/graphs-datasets/MUTAG@d0d278691a40f1d671294d5f3690a18acf6e0270/full.jsonl": {
+      "num_bytes": 353897,
+      "checksum": null
+    }
+  },
+  "download_size": 353897,
+  "features": {
+    "edge_index": {
+      "feature": {
+        "feature": {
+          "dtype": "int64",
+          "_type": "Value"
+        },
+        "_type": "List"
+      },
+      "_type": "List"
+    },
+    "node_feat": {
+      "feature": {
+        "feature": {
+          "dtype": "float64",
+          "_type": "Value"
+        },
+        "_type": "List"
+      },
+      "_type": "List"
+    },
+    "edge_attr": {
+      "feature": {
+        "feature": {
+          "dtype": "float64",
+          "_type": "Value"
+        },
+        "_type": "List"
+      },
+      "_type": "List"
+    },
+    "y": {
+      "feature": {
+        "dtype": "int64",
+        "_type": "Value"
+      },
+      "_type": "List"
+    },
+    "num_nodes": {
+      "dtype": "int64",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 950661,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 596764,
+      "num_examples": 188,
+      "dataset_name": "mutag"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
