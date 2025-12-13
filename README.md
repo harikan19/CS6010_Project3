@@ -101,8 +101,3 @@ python q4_explainability.py
 - Random Forest provides best interpretability via feature importance
 - GNNExplainer offers instance-specific explanations for GNN predictions
 
-## Authors
-[Your names and contributions]
-
-## Date
-December 2025
